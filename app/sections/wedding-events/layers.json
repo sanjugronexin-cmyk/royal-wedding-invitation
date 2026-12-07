@@ -1,0 +1,220 @@
+[
+  {
+    "name": "scene-details",
+    "left": 0,
+    "top": 0,
+    "width": 941,
+    "height": 1670
+  },
+  {
+    "name": "sky",
+    "left": 0,
+    "top": 0,
+    "width": 941,
+    "height": 1670
+  },
+  {
+    "name": "pool-and-terrace",
+    "left": 0,
+    "top": 1458,
+    "width": 941,
+    "height": 212
+  },
+  {
+    "name": "floating-diya",
+    "left": 597,
+    "top": 1522,
+    "width": 119,
+    "height": 140
+  },
+  {
+    "name": "lower-right-lotus",
+    "left": 712,
+    "top": 1543,
+    "width": 105,
+    "height": 69
+  },
+  {
+    "name": "lower-left-lotus",
+    "left": 372,
+    "top": 1542,
+    "width": 169,
+    "height": 128
+  },
+  {
+    "name": "palace",
+    "left": 623,
+    "top": 1264,
+    "width": 318,
+    "height": 253
+  },
+  {
+    "name": "left-flowers",
+    "left": 0,
+    "top": 1119,
+    "width": 222,
+    "height": 551
+  },
+  {
+    "name": "brass-lamp",
+    "left": 20,
+    "top": 1192,
+    "width": 206,
+    "height": 398
+  },
+  {
+    "name": "timeline-connectors",
+    "left": 188,
+    "top": 506,
+    "width": 113,
+    "height": 668
+  },
+  {
+    "name": "dinner-icon",
+    "left": 115,
+    "top": 988,
+    "width": 173,
+    "height": 170
+  },
+  {
+    "name": "reception-icon",
+    "left": 115,
+    "top": 755,
+    "width": 173,
+    "height": 170
+  },
+  {
+    "name": "ceremony-icon",
+    "left": 112,
+    "top": 520,
+    "width": 176,
+    "height": 170
+  },
+  {
+    "name": "dinner-plaque",
+    "left": 296,
+    "top": 980,
+    "width": 540,
+    "height": 198
+  },
+  {
+    "name": "reception-plaque",
+    "left": 296,
+    "top": 741,
+    "width": 543,
+    "height": 203
+  },
+  {
+    "name": "ceremony-plaque",
+    "left": 296,
+    "top": 512,
+    "width": 540,
+    "height": 202
+  },
+  {
+    "name": "title-flourish",
+    "left": 306,
+    "top": 416,
+    "width": 330,
+    "height": 47
+  },
+  {
+    "name": "eyebrow-ornament-right",
+    "left": 631,
+    "top": 243,
+    "width": 87,
+    "height": 7
+  },
+  {
+    "name": "eyebrow-ornaments",
+    "left": 222,
+    "top": 243,
+    "width": 88,
+    "height": 7
+  },
+  {
+    "name": "lotus-ornament",
+    "left": 301,
+    "top": 139,
+    "width": 337,
+    "height": 77
+  },
+  {
+    "name": "right-drapery",
+    "left": 607,
+    "top": 0,
+    "width": 334,
+    "height": 109
+  },
+  {
+    "name": "left-drapery",
+    "left": 0,
+    "top": 0,
+    "width": 333,
+    "height": 108
+  },
+  {
+    "name": "right-garlands",
+    "left": 747,
+    "top": 10,
+    "width": 194,
+    "height": 386
+  },
+  {
+    "name": "left-garlands",
+    "left": 0,
+    "top": 9,
+    "width": 189,
+    "height": 387
+  },
+  {
+    "name": "ceiling-flowers",
+    "left": 328,
+    "top": 0,
+    "width": 293,
+    "height": 115
+  },
+  {
+    "name": "parallax-backdrop",
+    "left": 0,
+    "top": 0,
+    "width": 941,
+    "height": 1670
+  },
+  {
+    "name": "lantern-lower-right",
+    "left": 853,
+    "top": 692,
+    "width": 70,
+    "height": 85,
+    "parallax": 1.18,
+    "float": 4
+  },
+  {
+    "name": "lantern-small-right",
+    "left": 867,
+    "top": 461,
+    "width": 58,
+    "height": 69,
+    "parallax": -0.48,
+    "float": 3
+  },
+  {
+    "name": "lantern-upper-right",
+    "left": 777,
+    "top": 356,
+    "width": 106,
+    "height": 121,
+    "parallax": 0.76,
+    "float": 2
+  },
+  {
+    "name": "lantern-left",
+    "left": 42,
+    "top": 428,
+    "width": 105,
+    "height": 115,
+    "parallax": 1.06,
+    "float": 1
+  }
+]

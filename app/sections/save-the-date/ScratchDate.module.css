@@ -1,0 +1,274 @@
+.plaque {
+  --scratch-gold: #e7b85e;
+  --plaque-outline: polygon(
+    0% 50%, 0.4% 42%, 1.5% 35%, 3.2% 29%, 5.6% 24%, 8.1% 21%,
+    10.2% 20%, 11.5% 13%, 13.5% 8%, 16.8% 4%, 20.6% 1%, 24.5% 0%,
+    75.5% 0%, 79.4% 1%, 83.2% 4%, 86.5% 8%, 88.5% 13%, 89.8% 20%,
+    91.9% 21%, 94.4% 24%, 96.8% 29%, 98.5% 35%, 99.6% 42%, 100% 50%,
+    99.6% 58%, 98.5% 65%, 96.8% 71%, 94.4% 76%, 91.9% 79%, 89.8% 80%,
+    88.5% 87%, 86.5% 92%, 83.2% 96%, 79.4% 99%, 75.5% 100%, 24.5% 100%,
+    20.6% 99%, 16.8% 96%, 13.5% 92%, 11.5% 87%, 10.2% 80%, 8.1% 79%,
+    5.6% 76%, 3.2% 71%, 1.5% 65%, 0.4% 58%
+  );
+  position: absolute;
+  inset-inline-start: 20.5%;
+  inset-block-start: 35.7%;
+  inline-size: 59%;
+  block-size: 15.9%;
+  color: #211505;
+}
+
+.frame,
+.frame::before,
+.frame::after {
+  position: absolute;
+  inset: 0;
+}
+
+.frame {
+  filter: drop-shadow(0 0 0.8cqw #e68a39a0) drop-shadow(0 0.45cqw 0.68cqw #020b20);
+}
+
+.frame::before,
+.frame::after {
+  clip-path: var(--plaque-outline);
+  content: "";
+}
+
+.frame::before {
+  background: linear-gradient(146deg, #784010, #ffc25c 12%, #fff0b8 24%, #a35c14 42%, #ed982a 59%, #fff0b8 81%, #a35213 100%);
+}
+
+.frame::after {
+  inset: 0.72cqw;
+  background:
+    radial-gradient(ellipse at 50% 50%, var(--scratch-gold) 40%, transparent 70%),
+    radial-gradient(ellipse at 18% 16%, #fff2c4 0%, transparent 42%),
+    linear-gradient(124deg, #c87b29, #f8d587 31%, #e3a24b 78%, #a45c1b);
+  box-shadow: inset 0 0 1.6cqw #9e551a70, inset 0 0 0 0.22cqw #ffdc90;
+}
+
+.ornament {
+  position: absolute;
+  z-index: 1;
+  inset-inline-start: 50%;
+  inset-block-start: -26%;
+  inline-size: 39%;
+  block-size: 31%;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 0 0.45cqw #f29b4eb0);
+  pointer-events: none;
+}
+
+.ornamentBottom {
+  inset-block-start: auto;
+  inset-block-end: -26%;
+  transform: translateX(-50%) rotate(180deg);
+}
+
+.ornament::before,
+.ornament::after,
+.ornament span {
+  position: absolute;
+  border: max(1px, 0.37cqw) solid #f8b859;
+  box-shadow: inset 0 0 0 max(1px, 0.13cqw) #a35a21, 0 0 0 max(1px, 0.105cqw) #fff1be;
+  content: "";
+}
+
+.ornament::before,
+.ornament::after {
+  inset-block-end: 20%;
+  inline-size: 27%;
+  block-size: 48%;
+  border-radius: 72% 25% 68% 30%;
+}
+
+.ornament::before {
+  inset-inline-start: 7%;
+  transform: rotate(26deg);
+}
+
+.ornament::after {
+  inset-inline-end: 7%;
+  transform: scaleX(-1) rotate(26deg);
+}
+
+.ornament span:first-child {
+  inset-block-start: 7%;
+  inset-inline-start: 42%;
+  inline-size: 16%;
+  block-size: 59%;
+  border-radius: 66% 14% 66% 32%;
+  background: radial-gradient(ellipse at 32% 29%, #fff3c0, #bf762b 42%, transparent 55%);
+  transform: rotate(-43deg);
+}
+
+.ornament span:nth-child(2),
+.ornament span:nth-child(3) {
+  inset-block-start: 32%;
+  inline-size: 18%;
+  block-size: 46%;
+  border-radius: 50% 50% 32% 68%;
+}
+
+.ornament span:nth-child(2) {
+  inset-inline-start: 28%;
+  transform: rotate(-32deg);
+}
+
+.ornament span:nth-child(3) {
+  inset-inline-end: 28%;
+  transform: scaleX(-1) rotate(-32deg);
+}
+
+.flower {
+  position: absolute;
+  inset-block-start: 40%;
+  inline-size: 13%;
+  aspect-ratio: 1;
+  background:
+    radial-gradient(circle at 50% 50%, #ba6a27 3%, #ffe2a2 10%, transparent 12%),
+    radial-gradient(ellipse at 50% 30%, #ffedbc 6%, #d89947 17%, transparent 19%),
+    radial-gradient(ellipse at 50% 70%, #ffedbc 6%, #d89947 17%, transparent 19%),
+    radial-gradient(ellipse at 31% 48%, #ffe6ad 6%, #d89947 17%, transparent 19%),
+    radial-gradient(ellipse at 69% 48%, #ffe6ad 6%, #d89947 17%, transparent 19%);
+  filter: drop-shadow(0 0 0.45cqw #efa14585);
+  pointer-events: none;
+}
+
+.flowerLeft {
+  inset-inline-start: -8.5%;
+  rotate: -19deg;
+}
+
+.flowerRight {
+  inset-inline-end: -8.5%;
+  rotate: 19deg;
+}
+
+.surface {
+  position: absolute;
+  z-index: 2;
+  inset: 0.95cqw;
+  clip-path: var(--plaque-outline);
+}
+
+.date,
+.scratchButton {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  inline-size: 100%;
+  block-size: 100%;
+  border-radius: inherit;
+  font-size: 4.15cqw;
+  font-style: italic;
+  line-height: 0.95;
+  text-align: center;
+}
+
+.date {
+  padding-inline: 1cqw;
+  background-color: var(--scratch-gold);
+  color: #4a2710;
+}
+
+.revealDay,
+.revealTime {
+  display: block;
+}
+
+.revealDay {
+  font-size: 7.15cqw;
+  font-variant-numeric: lining-nums;
+}
+
+.revealTime {
+  margin-block-start: 1.2cqw;
+  font-size: clamp(0.64rem, 2.85cqw, 1.65rem);
+  font-style: normal;
+  letter-spacing: 0.12em;
+}
+
+.scratchButton {
+  background-color: var(--scratch-gold);
+  cursor: grab;
+  touch-action: none;
+}
+
+.scratchButton:active {
+  cursor: grabbing;
+}
+
+.scratchButton:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -0.85cqw;
+}
+
+.scratchButton canvas {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.scratchHint {
+  position: relative;
+  pointer-events: none;
+}
+
+.confetti {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .confetti {
+    position: absolute;
+    z-index: 3;
+    inset: 50% auto auto 50%;
+    display: block;
+    pointer-events: none;
+  }
+
+  .confetti span {
+    position: absolute;
+    inline-size: clamp(3px, 0.75cqw, 8px);
+    block-size: clamp(4px, 1.25cqw, 12px);
+    border-radius: 1px;
+    background-color: #f5c152;
+    opacity: 0;
+    animation: date-confetti 880ms var(--pop-delay) both;
+  }
+
+  .confetti span:nth-child(3n) {
+    background-color: #fff0bb;
+  }
+
+  .confetti span:nth-child(3n + 1) {
+    background-color: #eb8395;
+  }
+
+  @keyframes date-confetti {
+    0% {
+      opacity: 0;
+      transform: scale(0.35);
+    }
+
+    12% {
+      opacity: 1;
+    }
+
+    62% {
+      opacity: 1;
+      transform: translate(var(--pop-x), var(--pop-y)) rotate(var(--pop-spin));
+    }
+
+    100% {
+      opacity: 0;
+      transform: translate(var(--pop-x), calc(var(--pop-y) + 12cqw)) rotate(var(--pop-spin)) scale(0.65);
+    }
+  }
+}

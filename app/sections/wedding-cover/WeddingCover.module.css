@@ -1,0 +1,64 @@
+.cover {
+  position: relative;
+  container-type: inline-size;
+  inline-size: 100%;
+  max-inline-size: 941px;
+  margin-inline: auto;
+}
+
+.invitation,
+.title span {
+  position: absolute;
+  inset-inline: 0;
+  text-align: center;
+  line-height: 1;
+}
+
+.invitation,
+.title {
+  font-family: var(--font-invitation-serif), Georgia, serif;
+  font-weight: 500;
+}
+
+.invitation {
+  inset-block-start: 27.27%;
+  font-size: 2.95cqw;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.article {
+  inset-block-start: 30.65%;
+  font-size: 4.45cqw;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+}
+
+.wedding {
+  inset-block-start: 33.28%;
+  font-size: 13.85cqw;
+  text-transform: uppercase;
+}
+
+.ceremony {
+  inset-block-start: 38.25%;
+  font-family: var(--font-invitation-script), cursive;
+  font-size: 15.2cqw;
+  font-weight: 400;
+}
+
+@supports (background-clip: text) {
+  .wedding,
+  .ceremony {
+    background-image: linear-gradient(
+      110deg,
+      var(--invitation-gold-deep) 19%,
+      var(--invitation-gold-light) 51%,
+      var(--invitation-gold) 70%,
+      var(--invitation-gold-deep) 84%
+    );
+    background-clip: text;
+    color: transparent;
+  }
+}
+

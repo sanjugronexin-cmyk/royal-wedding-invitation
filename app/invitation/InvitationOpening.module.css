@@ -1,0 +1,124 @@
+.opening {
+  display: grid;
+  min-block-size: 100svh;
+  place-items: center;
+  background: #031127;
+}
+
+.videoStage {
+  position: relative;
+  inline-size: min(100%, calc(100svh * 9 / 16));
+  aspect-ratio: 9 / 16;
+}
+
+.video {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+}
+
+.openingAction {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: 10%;
+  display: grid;
+  justify-items: center;
+  gap: 0.6rem;
+  padding-inline: 1rem;
+  color: var(--invitation-gold-light);
+  text-align: center;
+}
+
+.openingAction p {
+  padding: 0.25rem 0.65rem;
+  border-radius: 0.35rem;
+  background: #031127;
+  font-size: 0.85rem;
+}
+
+.openButton {
+  min-block-size: 2.75rem;
+  padding: 0.62rem clamp(1.1rem, 5vw, 1.8rem);
+  border: 1px solid #d5a458;
+  border-radius: 99rem;
+  background: #051326;
+  box-shadow: 0 0.3rem 1.3rem #0008;
+  color: var(--invitation-gold-light);
+  cursor: pointer;
+  font-family: var(--font-invitation-serif), Georgia, serif;
+  font-size: clamp(1rem, 5vw, 1.45rem);
+  font-weight: 500;
+  letter-spacing: 0.045em;
+  line-height: 1.1;
+}
+
+.openButton:hover:not(:disabled),
+.skipButton:hover,
+.musicButton:hover {
+  background: #182b46;
+}
+
+.openButton:disabled {
+  cursor: progress;
+}
+
+.openButton:focus-visible,
+.skipButton:focus-visible,
+.musicButton:focus-visible {
+  outline: 2px solid var(--invitation-gold-light);
+  outline-offset: 4px;
+}
+
+.skipButton {
+  position: absolute;
+  inset-inline-end: 0.75rem;
+  inset-block-start: 0.75rem;
+  min-block-size: 2.75rem;
+  padding-inline: 0.9rem;
+  border: 1px solid #a87539;
+  border-radius: 99rem;
+  background: #051326;
+  color: var(--invitation-gold-light);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.content:focus {
+  outline: none;
+}
+
+.music {
+  position: fixed;
+  z-index: 5;
+  inset-inline-end: max(0.9rem, env(safe-area-inset-right));
+  inset-block-end: max(0.9rem, env(safe-area-inset-bottom));
+  display: grid;
+  justify-items: end;
+  gap: 0.3rem;
+}
+
+.musicButton {
+  display: grid;
+  inline-size: 2.75rem;
+  min-block-size: 2.75rem;
+  place-items: center;
+  border: 1px solid #b47c37;
+  border-radius: 99rem;
+  background: #08162d;
+  box-shadow: 0 0.35rem 1rem #0007;
+  color: var(--invitation-gold-light);
+  cursor: pointer;
+}
+
+.musicButton svg {
+  inline-size: 1.33rem;
+  block-size: 1.33rem;
+}
+
+.musicStatus {
+  padding: 0.3rem 0.65rem;
+  border-radius: 0.4rem;
+  background: #08162d;
+  font-size: 0.8rem;
+}

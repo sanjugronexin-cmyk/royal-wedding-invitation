@@ -1,0 +1,78 @@
+.section {
+  position: relative;
+  container-type: inline-size;
+  inline-size: 100%;
+  max-inline-size: 941px;
+  margin-inline: auto;
+}
+
+.eyebrow,
+.heading,
+.names span {
+  position: absolute;
+  z-index: 1;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.eyebrow,
+.heading,
+.ampersand {
+  font-family: var(--font-invitation-serif), Georgia, serif;
+  font-weight: 500;
+}
+
+.eyebrow {
+  inset: 13.96% 0 auto;
+  font-size: 2.48cqw;
+  letter-spacing: 0.27em;
+  text-transform: uppercase;
+}
+
+.heading {
+  inset: 15.48% 0 auto;
+  font-size: 11.5cqw;
+  font-style: italic;
+}
+
+.names span {
+  translate: -50% 0;
+}
+
+.groom,
+.bride {
+  font-family: var(--font-invitation-script), cursive;
+  font-size: 12.65cqw;
+}
+
+.groom {
+  inset-block-start: 27.8%;
+  inset-inline-start: 67.8%;
+}
+
+.ampersand {
+  inset-block-start: 40.9%;
+  inset-inline-start: 50.4%;
+  font-size: 10.8cqw;
+  font-style: italic;
+}
+
+.bride {
+  inset-block-start: 54.4%;
+  inset-inline-start: 30.85%;
+}
+
+@supports (background-clip: text) {
+  .heading,
+  .names span {
+    background-image: linear-gradient(
+      110deg,
+      var(--invitation-gold-deep),
+      var(--invitation-gold-light) 52%,
+      var(--invitation-gold-deep)
+    );
+    background-clip: text;
+    color: transparent;
+  }
+}

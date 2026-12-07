@@ -1,0 +1,185 @@
+[
+  {
+    "name": "scene-details",
+    "left": 0,
+    "top": 0,
+    "width": 941,
+    "height": 1670
+  },
+  {
+    "name": "sky",
+    "left": 0,
+    "top": 0,
+    "width": 941,
+    "height": 1670
+  },
+  {
+    "name": "pool",
+    "left": 0,
+    "top": 1376,
+    "width": 941,
+    "height": 294
+  },
+  {
+    "name": "right-diya",
+    "left": 772,
+    "top": 1542,
+    "width": 146,
+    "height": 128
+  },
+  {
+    "name": "center-diya",
+    "left": 444,
+    "top": 1523,
+    "width": 135,
+    "height": 147
+  },
+  {
+    "name": "lotus-far",
+    "left": 712,
+    "top": 1450,
+    "width": 149,
+    "height": 90
+  },
+  {
+    "name": "lotus-near",
+    "left": 275,
+    "top": 1453,
+    "width": 151,
+    "height": 81
+  },
+  {
+    "name": "left-foreground",
+    "left": 0,
+    "top": 1428,
+    "width": 383,
+    "height": 242
+  },
+  {
+    "name": "palace",
+    "left": 618,
+    "top": 1237,
+    "width": 323,
+    "height": 201
+  },
+  {
+    "name": "right-brass-lamp",
+    "left": 851,
+    "top": 1268,
+    "width": 90,
+    "height": 187
+  },
+  {
+    "name": "left-brass-lamp",
+    "left": 0,
+    "top": 1147,
+    "width": 113,
+    "height": 371
+  },
+  {
+    "name": "closing-lotus",
+    "left": 243,
+    "top": 966,
+    "width": 454,
+    "height": 66
+  },
+  {
+    "name": "right-foliage",
+    "left": 818,
+    "top": 855,
+    "width": 123,
+    "height": 228
+  },
+  {
+    "name": "left-foliage",
+    "left": 0,
+    "top": 693,
+    "width": 126,
+    "height": 296
+  },
+  {
+    "name": "venue-plaque",
+    "left": 124,
+    "top": 440,
+    "width": 691,
+    "height": 487
+  },
+  {
+    "name": "directions-button",
+    "left": 273,
+    "top": 804,
+    "width": 395,
+    "height": 83
+  },
+  {
+    "name": "plaque-divider",
+    "left": 325,
+    "top": 647,
+    "width": 291,
+    "height": 28
+  },
+  {
+    "name": "map-pin",
+    "left": 444,
+    "top": 485,
+    "width": 54,
+    "height": 69
+  },
+  {
+    "name": "heading-flourish",
+    "left": 267,
+    "top": 377,
+    "width": 408,
+    "height": 43
+  },
+  {
+    "name": "eyebrow-line-right",
+    "left": 636,
+    "top": 238,
+    "width": 95,
+    "height": 9
+  },
+  {
+    "name": "eyebrow-lines",
+    "left": 211,
+    "top": 238,
+    "width": 93,
+    "height": 9
+  },
+  {
+    "name": "upper-lotus",
+    "left": 293,
+    "top": 120,
+    "width": 357,
+    "height": 86
+  },
+  {
+    "name": "top-florals",
+    "left": 0,
+    "top": 0,
+    "width": 439,
+    "height": 285
+  },
+  {
+    "name": "lantern",
+    "left": 815,
+    "top": 0,
+    "width": 79,
+    "height": 239
+  },
+  {
+    "name": "parallax-backdrop",
+    "left": 0,
+    "top": 0,
+    "width": 941,
+    "height": 1670
+  },
+  {
+    "name": "moon",
+    "left": 644,
+    "top": 22,
+    "width": 134,
+    "height": 136,
+    "parallax": 1.02
+  }
+]

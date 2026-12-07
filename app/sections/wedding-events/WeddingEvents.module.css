@@ -1,0 +1,76 @@
+.section {
+  position: relative;
+  container-type: inline-size;
+  inline-size: 100%;
+  max-inline-size: 941px;
+  margin-inline: auto;
+  font-family: var(--font-invitation-serif), Georgia, serif;
+  font-weight: 500;
+}
+
+.eyebrow,
+.title {
+  position: absolute;
+  inset-inline: 0;
+  text-align: center;
+  line-height: 1;
+}
+
+.eyebrow {
+  inset-block-start: 13.8%;
+  font-size: 3.2cqw;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.title {
+  inset-block-start: 15.8%;
+  font-size: 17cqw;
+  font-style: italic;
+}
+
+.schedule {
+  position: absolute;
+  inset-block-start: 32.45%;
+  inset-inline-start: 33.15%;
+  inline-size: 54.9%;
+  color: #580c0b;
+}
+
+.event {
+  display: grid;
+  grid-template-rows: 11.35cqw auto;
+  align-content: start;
+  block-size: 24.82cqw;
+  text-align: center;
+  line-height: 1;
+}
+
+.eventName {
+  font-size: 6.65cqw;
+  font-style: italic;
+  white-space: nowrap;
+}
+
+.eventTime {
+  color: #28140e;
+  font-family: var(--font-sans), Arial, sans-serif;
+  font-size: 2.42cqw;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+@supports (background-clip: text) {
+  .title {
+    background-image: linear-gradient(
+      108deg,
+      var(--invitation-gold-deep) 21%,
+      var(--invitation-gold-light) 48%,
+      var(--invitation-gold-deep) 80%
+    );
+    background-clip: text;
+    color: transparent;
+  }
+}

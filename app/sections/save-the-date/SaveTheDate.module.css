@@ -1,0 +1,82 @@
+.section {
+  position: relative;
+  container-type: inline-size;
+  inline-size: 100%;
+  max-inline-size: 941px;
+  margin-inline: auto;
+  font-family: var(--font-invitation-serif), Georgia, serif;
+  font-weight: 500;
+}
+
+.eyebrow,
+.title span,
+.countdownTitle {
+  position: absolute;
+  inset-inline: 0;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.eyebrow {
+  inset-block-start: 13.5%;
+  font-size: 3.22cqw;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.title span:first-child {
+  inset-block-start: 16.8%;
+  font-size: 7.9cqw;
+  font-style: italic;
+}
+
+.title span:last-child {
+  inset-block-start: 19.9%;
+  font-family: var(--font-invitation-script), cursive;
+  font-size: 20cqw;
+  font-weight: 400;
+}
+
+.countdownTitle {
+  inset-block-start: 56.23%;
+  font-size: 3.12cqw;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.countdown {
+  position: absolute;
+  inset-block-start: 61.4%;
+  inset-inline-start: 12.14%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  inline-size: 75.9%;
+}
+
+.countdown li {
+  display: grid;
+  text-align: center;
+  line-height: 1;
+}
+
+.count {
+  font-size: 8.5cqw;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.unit {
+  margin-block-start: 0.35cqw;
+  font-size: 2.55cqw;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+}
+
+@supports (background-clip: text) {
+  .title span,
+  .count {
+    background-image: linear-gradient(110deg, var(--invitation-gold-deep) 19%, var(--invitation-gold-light) 51%, var(--invitation-gold) 72%, var(--invitation-gold-deep) 84%);
+    background-clip: text;
+    color: transparent;
+  }
+}

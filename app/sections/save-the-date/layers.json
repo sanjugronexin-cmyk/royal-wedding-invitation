@@ -1,0 +1,161 @@
+[
+  {
+    "name": "scene-details",
+    "left": 0,
+    "top": 0,
+    "width": 941,
+    "height": 1671
+  },
+  {
+    "name": "sky",
+    "left": 0,
+    "top": 0,
+    "width": 941,
+    "height": 1671
+  },
+  {
+    "name": "peacock-backdrop",
+    "left": 0,
+    "top": 0,
+    "width": 941,
+    "height": 1671
+  },
+  {
+    "name": "terrace-depth-fill",
+    "left": 0,
+    "top": 903,
+    "width": 941,
+    "height": 768,
+    "depthPlane": "grounded"
+  },
+  {
+    "name": "terrace",
+    "left": 0,
+    "top": 928,
+    "width": 941,
+    "height": 743,
+    "depthPlane": "grounded"
+  },
+  {
+    "name": "right-peacock",
+    "left": 620,
+    "top": 1219,
+    "width": 293,
+    "height": 387,
+    "depthPlane": "grounded"
+  },
+  {
+    "name": "left-peacock",
+    "left": 42,
+    "top": 1218,
+    "width": 281,
+    "height": 384,
+    "depthPlane": "grounded"
+  },
+  {
+    "name": "terrace-bank",
+    "left": 0,
+    "top": 905,
+    "width": 941,
+    "height": 310
+  },
+  {
+    "name": "countdown-frame-4",
+    "left": 658,
+    "top": 995,
+    "width": 164,
+    "height": 198
+  },
+  {
+    "name": "countdown-frame-3",
+    "left": 481,
+    "top": 995,
+    "width": 160,
+    "height": 197
+  },
+  {
+    "name": "countdown-frame-2",
+    "left": 301,
+    "top": 996,
+    "width": 161,
+    "height": 197
+  },
+  {
+    "name": "countdown-frame-1",
+    "left": 117,
+    "top": 995,
+    "width": 167,
+    "height": 197
+  },
+  {
+    "name": "countdown-flourish",
+    "left": 345,
+    "top": 971,
+    "width": 247,
+    "height": 28
+  },
+  {
+    "name": "right-blossoms",
+    "left": 637,
+    "top": 0,
+    "width": 304,
+    "height": 255
+  },
+  {
+    "name": "left-blossoms",
+    "left": 0,
+    "top": 0,
+    "width": 426,
+    "height": 305
+  },
+  {
+    "name": "right-outer-lantern",
+    "left": 835,
+    "top": 0,
+    "width": 90,
+    "height": 461
+  },
+  {
+    "name": "right-inner-lantern",
+    "left": 764,
+    "top": 0,
+    "width": 86,
+    "height": 308
+  },
+  {
+    "name": "left-inner-lantern",
+    "left": 127,
+    "top": 0,
+    "width": 86,
+    "height": 288
+  },
+  {
+    "name": "left-outer-lantern",
+    "left": 33,
+    "top": 0,
+    "width": 88,
+    "height": 408
+  },
+  {
+    "name": "top-lotus",
+    "left": 303,
+    "top": 143,
+    "width": 339,
+    "height": 75
+  },
+  {
+    "name": "parallax-backdrop",
+    "left": 0,
+    "top": 0,
+    "width": 941,
+    "height": 1671
+  },
+  {
+    "name": "moon",
+    "left": 543,
+    "top": 28,
+    "width": 134,
+    "height": 134,
+    "parallax": 0.9
+  }
+]

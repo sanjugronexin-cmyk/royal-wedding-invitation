@@ -1,0 +1,15 @@
+.artwork {
+  position: relative;
+  overflow: clip;
+  content-visibility: auto;
+}
+
+.depthPlane {
+  position: absolute;
+  inset: 0;
+}
+
+.layer {
+  position: absolute;
+  max-inline-size: none;
+}
