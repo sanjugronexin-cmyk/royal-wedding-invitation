@@ -3,7 +3,7 @@ import layers from "./layers.json";
 import styles from "./WeddingVenue.module.css";
 
 const destination = "Sapthapadi Palace, 15/18 Chord Road, Rajajinagar Industrial Town, Bengaluru, Karnataka 560044";
-const directions = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(destination);
+const directions = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(destination)}&dir_action=navigate`;
 
 export default function WeddingVenue() {
   return (
