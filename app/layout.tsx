@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 
@@ -19,6 +19,10 @@ const invitationScript = localFont({
 export const metadata: Metadata = {
   title: "Royal Wedding Invitation",
   description: "You are cordially invited to the wedding ceremony.",
+};
+
+export const viewport: Viewport = {
+  viewportFit: "cover",
 };
 
 export default function RootLayout({

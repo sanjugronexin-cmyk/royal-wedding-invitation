@@ -20,19 +20,6 @@
   object-fit: contain;
 }
 
-@media (max-width: 767px) and (orientation: portrait) {
-  .videoStage {
-    inline-size: 100%;
-    block-size: 100svh;
-    block-size: 100dvh;
-    aspect-ratio: auto;
-  }
-
-  .video {
-    object-fit: cover;
-  }
-}
-
 .openingAction {
   position: absolute;
   inset-inline: 0;
@@ -97,6 +84,35 @@
   color: var(--invitation-gold-light);
   cursor: pointer;
   font-size: 0.85rem;
+}
+
+@media (max-width: 767px), (pointer: coarse) and (max-width: 1024px) {
+  .opening {
+    position: fixed;
+    inset: 0;
+    display: block;
+    min-block-size: 0;
+  }
+
+  .videoStage {
+    inline-size: 100%;
+    block-size: 100%;
+    aspect-ratio: auto;
+  }
+
+  .video {
+    object-fit: cover;
+  }
+
+  .openingAction {
+    inset-block-end: max(10%, env(safe-area-inset-bottom));
+    padding-inline: max(1rem, env(safe-area-inset-left)) max(1rem, env(safe-area-inset-right));
+  }
+
+  .skipButton {
+    inset-block-start: max(0.75rem, env(safe-area-inset-top));
+    inset-inline-end: max(0.75rem, env(safe-area-inset-right));
+  }
 }
 
 .content:focus {
